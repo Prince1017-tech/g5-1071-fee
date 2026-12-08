@@ -1,0 +1,90 @@
+notes app: A Notes Application is a web-based application used to create, store, view, edit and delete notes. It helps users manage their important information digitally.
+
+The application can be developed using React.js, JavaScript, HTML and CSS. LocalStorage can be used to store notes in the browser.
+
+which files are there in notes app?
+Navbar.jsx	Navigation bar
+NoteCard.jsx	Displays individual notes
+NoteForm.jsx	Form to create and edit notes
+Home.jsx	Displays all notes
+CreateNote.jsx	Creates new notes
+EditNote.jsx	Edits existing notes
+App.jsx	Main application component
+main.jsx	Entry point of React
+App.css	Component styling
+index.css	Global styling
+index.html	Main HTML file
+package.json	Dependencies and scripts
+vite.config.js	Vite configuration
+
+what is need of those files: Each file in a Notes Application is required to perform a specific task. These files divide the application into smaller parts, making the code organized, reusable and easy to maintain.
+In a Notes Application, different files are used to manage different functionalities. Navbar.jsx is used for navigation, NoteCard.jsx displays individual notes, and NoteForm.jsx takes note details from users. Home.jsx displays all saved notes, CreateNote.jsx creates new notes, and EditNote.jsx updates existing notes. App.jsx connects all components and pages, while main.jsx acts as the entry point of the React application. App.css and index.css are used for styling the application. index.html provides the basic HTML structure, package.json manages project dependencies and scripts, and vite.config.js configures the Vite development server. LocalStorage is used to save notes in the browser. All these files make the application organized, reusable and easy to maintain.
+
+
+Describe what is written there in each  files
+Components Folder
+1. Navbar.jsx
+- Contains the navigation bar code.
+- Displays the app name, Home button, Create Note button and Search bar.
+- Helps users navigate through the application.
+2. NoteCard.jsx
+- Contains the design and structure of an individual note.
+- Displays note title, description and date.
+- Contains Edit and Delete buttons.
+3. NoteForm.jsx
+- Contains the form used to enter note details.
+- Includes title input, description textarea and Save button.
+- Used for creating and editing notes.
+2. Pages Folder
+3. Home.jsx
+- Contains the main page of the application.
+- Fetches and displays all saved notes.
+- Includes search and create note functionality.
+5. CreateNote.jsx
+- Contains the code for creating a new note.
+- Takes title and description from the user.
+- Validates and saves the entered information.
+6. EditNote.jsx
+- Contains the code for editing existing notes.
+- Retrieves the selected note.
+- Displays previous information and saves updated details.
+3. Main React Files
+4. App.jsx
+- Contains the main application component.
+- Connects different pages and components.
+- Handles routing and overall application structure.
+8. main.jsx
+- Acts as the entry point of the React application.
+- Imports React, App.jsx and CSS files.
+- Renders the App component inside the HTML root element.
+4. CSS Files
+5. App.css
+- Contains CSS code for application components.
+- Defines colors, buttons, note cards, forms and layouts.
+- Controls the overall appearance of the application.
+10. index.css
+- Contains global CSS rules.
+- Defines default font, background, margins and padding.
+- Applies common styling throughout the application.
+5. Root Directory Files
+6. index.html
+- Contains the basic HTML structure.
+- Includes the root div where React renders the application.
+- Loads the main JavaScript file.
+12. package.json
+- Contains project details and dependencies.
+- Stores installed libraries like React and React DOM.
+- Contains scripts such as npm run dev and npm run build.
+13. vite.config.js
+- Contains Vite configuration settings.
+- Configures the development server and build process.
+- Helps run the React application efficiently.
+
+
+describe flow of the system
+First, the user opens the Notes Application, and the main.jsx file loads the App.jsx component. The App component manages navigation between different pages. The user reaches the Home.jsx page, where all saved notes are displayed using NoteCard.jsx. When the user clicks on Create Note, the CreateNote.jsx page opens, where NoteForm.jsx takes the title and description as input. After clicking the Save button, the note is stored in LocalStorage and displayed on the Home page. Users can also edit notes through EditNote.jsx, delete existing notes and search for specific notes. Whenever a note is updated or deleted, the changes are reflected on the Home page.
+
+Flow in short:
+
+User → App.jsx → Home.jsx → Create/Edit Note → NoteForm.jsx → LocalStorage → Updated Notes Displayed on Home Page.
+
